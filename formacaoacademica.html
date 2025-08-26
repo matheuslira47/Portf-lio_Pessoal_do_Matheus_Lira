@@ -1,0 +1,214 @@
+<!DOCTYPE html> <!-- Declara o tipo de documento HTML -->
+<html lang="en"> <!-- Define o idioma da página como inglês -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres para UTF-8 -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Garante compatibilidade com o Internet Explorer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Torna o layout responsivo em dispositivos móveis -->
+    <title>Portfólio Pessoal do Matheus Lira</title> <!-- Título exibido na aba do navegador -->
+    <style>
+        body{
+            margin: 0; /* Remove margens padrão do body */
+        }
+        .container {
+            display: grid; /* Ativa o layout em grid para o container principal */
+        }
+
+        header {
+            grid-column-start: 1; /* Cabeçalho ocupa da coluna 1 */
+            grid-column-end: 12; /* até a coluna 12 do grid */
+            grid-row-start: 1; /* Inicia na linha 1 */
+            grid-row-end: 1; /* Termina na linha 1 */
+            background-color: #04570b; /* Cor de fundo do cabeçalho */
+        }
+
+        .menu {
+            grid-column-start: 6; /* Menu começa na coluna 6 */
+            grid-column-end: 12; /* Menu termina na coluna 12 */
+            grid-row-start: 1; /* Linha inicial do menu */
+            grid-row-end: 1; /* Linha final do menu */
+            justify-content: center; /* Centraliza os itens do menu */
+            gap: 20px; /* Espaçamento entre itens do menu */
+        }
+
+        .imagem_lira {
+            grid-column-start: 1; /* Imagem começa na coluna 1 */
+            grid-column-end: 3; /* Imagem termina na coluna 3 */
+        }
+
+        .principal {
+            grid-column-start: 3; /* Conteúdo principal começa na coluna 3 */
+            grid-column-end: 12; /* Termina na coluna 12 */
+            padding-left: 15px; /* Espaço à esquerda */
+            padding-right: 30px; /* Espaço à direita */
+            text-align: justify; /* Justifica o texto */
+        }
+
+        .principal ul {
+            list-style-type: disc; /* Exibe marcadores na lista */
+            padding-left: 20px; /* Espaço à esquerda da lista */
+            color: #506E6A; /* Cor do texto da lista */
+            display: block; /* Lista ocupa bloco inteiro */
+            width: 100%;    /* Lista ocupa toda a largura disponível */
+            column-count: 1; /* Lista em uma única coluna */
+            font-size: 16px; /* Tamanho da fonte da lista */
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* Fonte da lista */
+        }
+
+        header {
+            background-color: #04570b; /* Cor de fundo do cabeçalho (repetido) */
+        }
+
+        ul {
+            list-style-type: none; /* Remove marcadores das listas do menu */
+            color: #506E6A; /* Cor do texto dos itens do menu */
+        }
+
+        a,
+        a:link {
+            text-decoration: none; /* Remove sublinhado dos links */
+            padding: 8px 16px; /* Espaço interno dos links */
+            border: solid #506E6A 1px; /* Borda dos links */
+        }
+
+        li {
+            float: left; /* Itens do menu ficam lado a lado */
+        }
+
+        .principal ul li {
+            float: none; /* Remove o float dos itens da lista principal */
+            display: list-item; /* Cada item aparece em linha vertical */
+        }
+
+        a:hover {
+            background-color: #506E6A; /* Cor de fundo ao passar o mouse */
+            color: white; /* Cor do texto ao passar o mouse */
+        }
+
+        footer {
+            grid-column-start: 1; /* Rodapé começa na coluna 1 */
+            grid-column-end: 12; /* Rodapé termina na coluna 12 */
+            grid-row-start: 1; /* Linha inicial do rodapé */
+            grid-row-end: 6; /* Linha final do rodapé */
+            background-color: #506E6A; /* Cor de fundo do rodapé */
+            color: white; /* Cor do texto do rodapé */
+            text-align: center; /* Centraliza o texto do rodapé */
+        }
+
+        /* Responsividade para dispositivos móveis */
+        @media only screen and (max-width: 767px) {
+            .wrapper {
+               grid-column-start: 1; /* Wrapper ocupa toda a largura */
+                grid-column-end: 1;
+            }
+
+            .imagem_lira {
+                grid-column-start: 1; /* Imagem ocupa toda a largura */
+                grid-column-end: 1;
+            }
+
+            .principal {
+                grid-column-start: 1; /* Conteúdo principal ocupa toda a largura */
+                grid-column-end: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="container">
+        <h1 style="color: white; text-align: center;">Portfólio Pessoal do Matheus Lira (CV online)</h1> <!-- Título principal do site -->
+        <br>
+    </header>
+    <nav class="container menu">
+        <ul>
+            <li><a href="desenvolvimento.html">Sobre mim</a></li> <!-- Link para página "Sobre mim" -->
+            <li><a href="formacaoacademica.html">Formação Acadêmica</a></li> <!-- Link para página "Formação Acadêmica" -->
+            <li><a href="portfolio.html">Portfólio</a></li> <!-- Link para página "Portfólio" -->
+            <li><a href="contate-me.html">Contate-me</a></li> <!-- Link para página "Contate-me" -->
+        </ul>
+    </nav>
+    <div class="container wrapper">
+        <aside class="imagem_lira">
+            <img src="Foto_Linkedin.jpeg" alt="Foto 3x4" height="255" width="280"> <!-- Foto do autor -->
+            <div class="infos">
+                <p><strong>Cargo: </strong> Estudante de Engenharia de Software</p> <!-- Cargo atual -->
+                <p>
+                    <strong>Data do Nascimento: </strong>
+                    18/06/2000 <!-- Data de nascimento -->
+                </p>
+                <br><br><br>
+            </div>
+        </aside>
+        <section class=" principal">
+            <h1>
+                Formação Acadêmica <!-- Título da seção de formação -->
+            </h1>
+            <div class="card">
+
+                <ul>
+                    <li>
+                    <strong>Ciência de Dados (FATEC Jundiaí)</strong> — em andamento (2024)
+                    <ul>
+                        <li>Ênfase em análise de dados, estatística, programação e IA.</li>
+                        <li>Complementa experiência prática em indicadores logísticos e gestão de estoque.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Engenharia Elétrica (Universidade São Judas Tadeu)</strong> — concluído (2023)
+                    <ul>
+                        <li>Base em sistemas elétricos, automação e eficiência.</li>
+                        <li>Fortaleceu visão analítica e aplicação de soluções técnicas em processos industriais.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Gestão de Energia e Eficiência Energética (Fatec Franco da Rocha)</strong> — concluído (2021)
+                    <ul>
+                        <li>Formação em sustentabilidade e uso inteligente de recursos energéticos.</li>
+                        <li>Aplicações em análise de custos, eficiência e melhoria de operações.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Técnico em Equipamentos Biomédicos (SENAI São Paulo)</strong> — concluído (2018)
+                    <ul>
+                        <li>Manutenção e calibração de equipamentos hospitalares.</li>
+                        <li>Desenvolvimento de competências em manutenção preventiva.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Curso de Aprendizagem Industrial: Eletricista de Manutenção (SENAI São Paulo)</strong> — concluído (2016)
+                    <ul>
+                        <li>Fundamentos de sistemas elétricos industriais.</li>
+                        <li>Primeiros passos em processos industriais e tecnológicos.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Certificação em Algoritmos e Lógica de Programação (Hashtag Treinamentos)</strong>
+                    <ul>
+                        <li>Fundamentos de programação aplicados à análise de dados e automação de processos.</li>
+                    </ul>
+                    </li>
+                    <br>
+                    <li>
+                    <strong>Integração entre formações</strong>
+                    <ul>
+                        <li>Combinação de tecnologia, energia, engenharia e dados para atuação multidisciplinar.</li>
+                        <li>Visão sistêmica conectando processos logísticos, análise de dados e eficiência operacional.</li>
+                    </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    <footer class="container">
+        <h1>Desenvolvido para fins educacionais</h1> <!-- Rodapé informando o objetivo do site -->
+    </footer>
+    </div>
+</body>
+
+</html>
